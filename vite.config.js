@@ -6,5 +6,6 @@ export default defineConfig({
   server: {
     port: 5173,
     open: false,
+      base: '/https://github.com/renukadevipilli6-vit/global-buyer-dashboard.git/',
   },
 });
